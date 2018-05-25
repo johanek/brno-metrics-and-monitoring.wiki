@@ -1,6 +1,6 @@
 # Code Of Conduct
 
-Brno Metrics and Montoring is dedicated to providing a harassment-free meetup experience for everyone. We do not tolerate harassment of meetup participants in any form. Participants violating these rules may be sanctioned or expelled from the meetup at the discretion of the organisers.
+Brno Metrics and Monitoring is dedicated to providing a harassment-free meetup experience for everyone. We do not tolerate harassment of meetup participants in any form. Participants violating these rules may be sanctioned or expelled from the meetup at the discretion of the organisers.
 
 This code of conduct applies to attendees, speakers, and organisers at the monthly meetups and in related social events. This includes slide decks and communications via meetup.com
 
